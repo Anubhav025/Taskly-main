@@ -57,8 +57,7 @@
                   <div class="form-field">
                     <label for="exampleFormControlSelect2" id="lists" class="form-label">List</label>
                     <select class="form-control" id="exampleFormControlSelect2">
-                      <option>To do</option>
-                      <option value="todo">To do</option>
+                      <option value="todo">To Do</option>
                       <option value="inprogress">In Progress</option>
                       <option value="done">Done</option>
                     </select>
@@ -78,19 +77,23 @@
               </div>
             </div>
 
-            <div id="btn-grp" class="btn-group" role="group" aria-label="Basic radio toggle button group">
+            <div id="btn-grp" class="btn-group" role="group">
+
               <label class="btn-check btn-outline theme-success">
-                <input type="radio" name="btnradio" autocomplete="off" checked>
+                <input type="radio" name="btnradio" value="Low" checked>
                 Low
               </label>
+
               <label class="btn-check btn-outline theme-warning">
-                <input type="radio" name="btnradio" autocomplete="off">
-                medium
+                <input type="radio" name="btnradio" value="Medium">
+                Medium
               </label>
+
               <label class="btn-check btn-outline theme-danger">
-                <input type="radio" name="btnradio" autocomplete="off">
+                <input type="radio" name="btnradio" value="High">
                 High
               </label>
+
             </div>
 
             <div class="form-field">
@@ -160,7 +163,7 @@
           </div>
           <div class="card-footer fg-2">
             Due Dec 22
-             <button type="button" class="btn-outline theme-danger type=" button class="btn-solid theme-primary"
+            <button type="button" class="btn-outline theme-danger type=" button class="btn-solid theme-primary"
               data-bs-toggle="dialog" data-bs-target="#exampleDialog">Delet</button>
             <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
               <div class="dialog-header">
@@ -172,7 +175,7 @@
               </div>
               <div id="del-btn" class="dialog-footer">
                 <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
-                <button type="button" id="cls-btn " class="btn-solid theme-danger">Delete</button>
+                <button type="button" id="cls-btn "id="confirmDelete" class="btn-solid theme-danger">Delete</button>
               </div>
             </dialog>
           </div>
@@ -201,7 +204,7 @@
               </div>
               <div class="dialog-footer">
                 <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
-                <button type="button" class="btn-solid theme-primary">Save changes</button>
+                <button type="button" id="confirmDelete" class="btn-solid theme-primary">Save changes</button>
               </div>
             </dialog>
           </div>
@@ -229,7 +232,7 @@
               </div>
               <div class="dialog-footer">
                 <button type="button" class="btn-solid theme-secondary" data-bs-dismiss="dialog">Close</button>
-                <button type="button" class="btn-solid theme-primary">Save changes</button>
+                <button type="button" id="confirmDelete" class="btn-solid theme-primary">Save changes</button>
               </div>
             </dialog>
           </div>
@@ -400,8 +403,8 @@
     </div>
   </div>
   <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
-    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
-    crossorigin="anonymous"></script>
+    integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous">
+  </script>
 
   <script src="script.js"></script>
 </body>

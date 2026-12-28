@@ -47,3 +47,81 @@ body{
     display: flex;
 }
 
+/* Tablet and iPad */
+@media (max-width: 1024px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .grid-cols-3 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .card-title {
+        font-size: 18px;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .card-footer {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}
+
+
+/* Mobile devices */
+@media (max-width: 767px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .grid-cols-3 {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .heading .grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .drawer-body {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .task-btn {
+        width: 100%;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card-title {
+        font-size: 16px;
+    }
+
+    .card-footer {
+        font-size: 14px;
+    }
+
+    .typo {
+        font-size: 18px;
+    }
+
+    .Lists {
+        flex-direction: column;
+    }
+
+    .dialog {
+        max-width: 90vw;
+    }
+}
