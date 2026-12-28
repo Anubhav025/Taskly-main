@@ -37,7 +37,7 @@
           </ul>
           <button type="button" class="btn-solid task-btn theme-primary btn-solid theme-primary" data-bs-toggle="dialog"
             data-bs-target="#exampleDialog1">+New task</button>
-            <dialog class="dialog" id="exampleDialog1" aria-labelledby="exampleDialogLabel">
+          <dialog class="dialog" id="exampleDialog1" aria-labelledby="exampleDialogLabel">
             <div class="dialog-header">
               <h1 class="dialog-title" id="exampleDialogLabel">New Task</h1>
               <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
@@ -78,10 +78,19 @@
               </div>
             </div>
 
-            <div class="btn-group" role="group" aria-label="Basic mixed styles example">
-              <button type="button" class="btn-outline theme-success">Low</button>
-              <button type="button" class="btn-outline theme-warning">Medium</button>
-              <button type="button" class="btn-outline theme-danger">High</button>
+            <div id="btn-grp" class="btn-group" role="group" aria-label="Basic radio toggle button group">
+              <label class="btn-check btn-outline theme-success">
+                <input type="radio" name="btnradio" autocomplete="off" checked>
+                Low
+              </label>
+              <label class="btn-check btn-outline theme-warning">
+                <input type="radio" name="btnradio" autocomplete="off">
+                medium
+              </label>
+              <label class="btn-check btn-outline theme-danger">
+                <input type="radio" name="btnradio" autocomplete="off">
+                High
+              </label>
             </div>
 
             <div class="form-field">
@@ -151,7 +160,7 @@
           </div>
           <div class="card-footer fg-2">
             Due Dec 22
-            <button type="button" class="delete-btn" class="btn-outline theme-danger type=" button class="btn-solid theme-primary"
+             <button type="button" class="btn-outline theme-danger type=" button class="btn-solid theme-primary"
               data-bs-toggle="dialog" data-bs-target="#exampleDialog">Delet</button>
             <dialog class="dialog" id="exampleDialog" aria-labelledby="exampleDialogLabel">
               <div class="dialog-header">
@@ -394,7 +403,7 @@
     integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
     crossorigin="anonymous"></script>
 
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 
 </html>
